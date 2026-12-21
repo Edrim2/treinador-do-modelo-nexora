@@ -7,4 +7,7 @@ validate:
 evals:
 	npm run evals:check
 
-.PHONY: check validate evals
+splits:
+	npm run splits -- data/sample.jsonl
+
+.PHONY: check validate evals splits

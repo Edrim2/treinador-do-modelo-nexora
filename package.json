@@ -10,6 +10,7 @@
     "evals:check": "node evals/run.mjs --check",
     "evals:report": "node evals/run.mjs --report",
     "test": "node --test test/*.test.mjs",
-    "check": "npm run validate && npm run evals:check && npm test"
+    "check": "npm run validate && npm run evals:check && npm test",
+    "splits": "node scripts/make-splits.mjs"
   }
 }

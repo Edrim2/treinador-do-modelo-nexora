@@ -26,6 +26,17 @@ npm run check           # valida o dataset amostra + tarefas + testes
 npm run validate        # valida data/sample.jsonl
 npm run evals:check     # valida as tarefas de avaliação
 npm run evals:report    # compara os resultados salvos em evals/results/
+npm run splits -- <arquivo.jsonl>   # gera data/splits/{train,val,test}.jsonl + manifest
+```
+
+## Splits
+
+`scripts/make-splits.mjs` valida o JSONL (schema, duplicata, segredo), embaralha
+com seed fixa e grava `data/splits/{train,val,test}.jsonl` mais um
+`manifest.json` com hash do dataset, seed, proporções e contagens.
+
+```bash
+node scripts/make-splits.mjs --seed 42 --train 0.8 --val 0.1 data/curated/dataset.jsonl
 ```
 
 ## Fluxo
