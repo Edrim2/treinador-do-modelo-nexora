@@ -1,12 +1,15 @@
 {
-  "name": "blockfire-signal",
-  "version": "1.0.0",
+  "name": "nexora-model-training",
+  "version": "0.1.0",
   "private": true,
-  "main": "index.js",
+  "type": "module",
+  "description": "Dados, avaliação e experimentos do modelo próprio da NEXORA.",
   "scripts": {
-    "start": "node index.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.0"
+    "validate": "node scripts/validate-dataset.mjs data/sample.jsonl",
+    "stats": "node scripts/validate-dataset.mjs --stats data/sample.jsonl",
+    "evals:check": "node evals/run.mjs --check",
+    "evals:report": "node evals/run.mjs --report",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run validate && npm run evals:check && npm test"
   }
 }

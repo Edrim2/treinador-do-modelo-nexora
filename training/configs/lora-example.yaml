@@ -1,0 +1,23 @@
+# Exemplo de configuração (não executado por este repositório)
+base_model: "<modelo aberto compatível>"
+method: lora
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+training:
+  epochs: 2
+  batch_size: 4
+  gradient_accumulation: 8
+  learning_rate: 0.0002
+  max_seq_length: 4096
+  seed: 42
+
+dataset:
+  train: data/splits/train.jsonl
+  validation: data/splits/val.jsonl
+
+# Antes de rodar: preencha evals/baseline.md e compare o resultado depois.

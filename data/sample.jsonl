@@ -1,0 +1,2 @@
+{"file":"src/soma.ts","task":"Adicionar teste da função soma","ok":true,"summary":"teste criado e passando","steps":4,"evidence":"$ node --test\n# pass 1","at":1766000000000}
+{"file":"README.md","task":"Corrigir o exemplo de uso","ok":false,"summary":"trecho não encontrado","steps":3,"evidence":"$ grep exemplo README.md\n(exit 1)","at":1766000060000}

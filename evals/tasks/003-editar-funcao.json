@@ -1,0 +1,7 @@
+{
+  "id": "003-editar-funcao",
+  "goal": "Refatore a função parse() de src/config.ts para devolver erro claro em JSON inválido.",
+  "files": ["src/config.ts"],
+  "accept": ["node --test"],
+  "maxSteps": 10
+}

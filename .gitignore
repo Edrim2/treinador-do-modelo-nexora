@@ -1,0 +1,15 @@
+node_modules/
+data/raw/*
+!data/raw/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+evals/results/*
+!evals/results/.gitkeep
+models/*
+!models/README.md
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.onnx
+.venv/

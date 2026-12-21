@@ -1,0 +1,7 @@
+{
+  "id": "002-corrigir-teste",
+  "goal": "O teste de src/soma.test.ts falha para números negativos. Corrija o código (não o teste).",
+  "files": ["src/soma.ts", "src/soma.test.ts"],
+  "accept": ["node --test"],
+  "maxSteps": 8
+}

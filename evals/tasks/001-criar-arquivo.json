@@ -1,0 +1,7 @@
+{
+  "id": "001-criar-arquivo",
+  "goal": "Crie src/ola.ts exportando a função ola() que retorna a string 'olá'.",
+  "files": ["src/ola.ts"],
+  "accept": ["node --test"],
+  "maxSteps": 8
+}
