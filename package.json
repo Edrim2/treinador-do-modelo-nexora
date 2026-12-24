@@ -10,6 +10,10 @@
     "evals:check": "node evals/run.mjs --check",
     "evals:report": "node evals/run.mjs --report",
     "test": "node --test test/*.test.mjs",
+    "import": "node scripts/import-app-dataset.mjs",
+    "build:chat": "node scripts/build-chat-jsonl.mjs",
+    "evals:run": "node evals/run-agent.mjs",
+    "train:lora": "bash scripts/train-lora.sh",
     "check": "npm run validate && npm run evals:check && npm test",
     "splits": "node scripts/make-splits.mjs"
   }
