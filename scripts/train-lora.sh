@@ -32,9 +32,8 @@ if [ ! -f "$DATASET" ]; then
   exit 1
 fi
 
-if ! grep -q "evals/baseline.md" docs/decisions.md 2>/dev/null; then
-  echo "Aviso: configure evals/baseline.md ANTES de treinar para poder comparar."
-fi
+echo "Verificando prontidão (linha de base + volume de exemplos)..."
+node scripts/check-readiness.mjs --dataset "$DATASET"
 
 mkdir -p "$OUTPUT"
 
